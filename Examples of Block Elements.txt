@@ -1,0 +1,21 @@
+Examples of Block Elements:
+
+<div> → container block
+<p> → paragraph
+<h1> to <h6> → headings
+<ul>, <ol>, <li> → lists
+<table> → table
+
+Inline vs Block:
+
+Block element → full width, new line to start...
+Example: <div>, <p>
+
+Inline element → inside the line to style, don't take full width.
+Example: <span style="">, <a href="">, <img src="">
+
+✔ div = block, span = inline
+
+behavior: scroll → contnuously move (default), slide → one side move to stop, alternate → like
+bounce side to side move...
+scrollamount: scrollamount="2" → very slow to move, scrollamount="10" → fast to move.

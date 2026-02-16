@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        <title>Student Form</title>
+    </head>
+    <body>
+        <h1>Course Registration form</h1>
+        <form> <!--user input collect panna-->
+            <!--Text Input-->
+            <label for="sname">Student Name</label>
+            <input type="text" id="sname" name="sname"><br><br>
+
+            <!--Date-->
+            <label>Date of Birth</label>
+            <input type="date" name="date"><br><br>
+
+            <!--number-->
+            <label for="phno">Phone Number</label>
+            <input type="number" id="phno" name="phno" max="9999999999" min="1000000000"><br><br>
+
+            <!--radio (any one option)-->
+            <label for="gender">Gender</label>
+            <label><input type="radio" name="gender">Male</label>
+            <label><input type="radio" name="gender">Female</label>
+            <label><input type="radio" name="gender">Transgender</label><br><br>
+
+            <!--text(maxlength)-->
+            <label for="qualification">Highest Qualification</label>
+            <input type="text" id="qualification" name="qualification" maxlength="10"><br><br>
+
+            <!--number (specify range in year)-->
+            <label for="passout" >Passed out Year</label>
+            <input type="number" id="year" name="year" min="2000" max="2025"><br><br>
+
+            <!--email-->
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email"><br><br>
+
+            <!--password-->
+            <label for="password">password</label>
+            <input type="password" id="password" name="password" placeholder="Enter valid password" required><br><br>
+
+            <!--option(dropdowns select one)-->
+            <label for="Courses">Courses</label>
+            <select id="Courses" name="Courses">
+                <option value="">--List of Courses--</option>
+                <Option value="FullStack">FullStack</Option>
+                <option value="Ehical Hacking">Ethical Hacking</option>
+                <option value="UI/UX">UI/UX</option>
+                <option value="AI/ML">AI/ML</option>
+                </select><br><br>
+
+            <!--textarea (write endless)-->
+                <p>Address</p>
+            <textarea id="address" name="address" rows="3" cols="20" ></textarea><br><br>
+
+            <!--checkbox(select many)-->
+            <label for="skill">Skills</label>
+            <label><input type="checkbox" name="python">Python</label>
+            <label><input type="checkbox" name="java">Java</label>
+            <label><input type="checkbox" name="C/C++">C/C++</label>
+            <label><input type="checkbox" name="others">Others</label><br><br>
+            
+             <!--button
+            <input type="submit" value="Submit">-->
+            <button onclick="">Submit</button><br><br>
+           </form>
+    </body>
+</html>

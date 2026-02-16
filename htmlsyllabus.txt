@@ -1,0 +1,135 @@
+Day 01: Agenda:
+ # Introduction to HTML.
+ # HTML Basics.
+ # HTML Elements.
+
+Introduction to HTML
+1. What is HTML?
+ # HTML stands for HyperText Markup Language.
+ # It is the standard language used to create and design web pages.
+ # HTML is not a programming language – it is a markup language, which means
+it uses tags to describe the structure of a webpage.
+
+2. Why use HTML?
+ # Every website you see on the internet is built with HTML (at least as the
+base).
+It tells the browser what content to display:
+ # Text.
+ # Images.
+ # Links.
+ # Tables.
+ # Forms.
+ # Videos, etc.
+
+3. Features of HTML:
+ 1. Easy to learn and use.
+ 2. Supported by all web browsers.
+ 3. Can be combined with:
+ # CSS (to style the page)
+ # JavaScript (to make the page interactive).
+ 4. Platform-independent (works on Windows, Mac, Linux, mobile, etc.).
+
+4. HTML Basics:
+<!DOCTYPE html>
+<html>
+<head>
+ <title>My First Page</title>
+</head>
+<body>
+ <h1>Hello World!</h1>
+ <p>This is a paragraph.</p>
+</body>
+</html>
+
+5. HTML Elements
+An element = opening tag + content + closing tag
+Eg: <p>This is a paragraph.</p>
+
+6. HTML TAGS:
+1. Basic Structure Tags:
+<!DOCTYPE html> <!-- Defines the document type -->
+<html> <!-- Root element -->
+<head> <!-- Head section (not visible on page) -->
+<title>Title</title> <!-- Page title shown in browser tab -->
+<body> <!-- Body section (all visible content) -->
+
+2. Text Formatting Tags:
+<h1> to <h6> <!-- Headings -->
+<p> <!-- Paragraph -->
+<br> <!-- Line Break -->
+<hr> <!-- Horizontal line -->
+<b> or <strong> <!-- Bold text -->
+<i> or <em> <!-- Italic/Emphasized text -->
+<u> <!-- Underlined text -->
+<small> <!-- Smaller text -->
+<mark> <!-- Highlighted text -->
+<sup> <!-- Superscript -->
+<sub> <!-- Subscript -->
+<pre> <!-- Preformatted text -->
+<code> <!-- Code snippet -->
+
+3. Links and Media:
+<a href="url"> <!-- Hyperlink -->
+<img src="image.jpg" alt="desc"> <!-- Image -->
+<video src="video.mp4" controls></video> <!-- Video -->
+<audio src="audio.mp3" controls></audio> <!-- Audio -->
+<iframe src="url"></iframe> <!-- Embed page/video -->
+
+4. Lists:
+<ul> <!-- Unordered list -->
+ <li>Item</li>
+</ul>
+<ol> <!-- Ordered list -->
+ <li>Item</li>
+</ol>
+<dl> <!-- Description list -->
+ <dt>Term</dt>
+ <dd>Definition</dd>
+</dl>
+
+5. Tables:
+<table>
+ <tr> <!-- Table row -->
+ <th>Heading</th> <!-- Table heading -->
+ <td>Data</td> <!-- Table data -->
+ </tr>
+</table>
+
+6. Forms & Input:
+<form> <!-- Form -->
+<input type="text"> <!-- Text input -->
+<input type="password"> <!-- Password input -->
+<input type="email"> <!-- Email input -->
+<input type="number"> <!-- Number input -->
+<input type="checkbox"> <!-- Checkbox -->
+<input type="radio"> <!-- Radio button -->
+<input type="submit"> <!-- Submit button -->
+<textarea></textarea> <!-- Multiline text -->
+<select> <!-- Dropdown -->
+<option>Option 1</option>
+</select>
+<button>Click Me</button>
+<label>Label</label>
+
+7. Semantic HTML5 Tags:
+<header> <!-- Page header -->
+<nav> <!-- Navigation menu -->
+<main> <!-- Main content -->
+<section> <!-- Section of content -->
+<article> <!-- Article or post -->
+<aside> <!-- Sidebar -->
+<footer> <!-- Page footer -->
+
+8. Grouping & Container Tags:
+<div> <!-- Block container -->
+<span> <!-- Inline container -->
+
+9. Meta & Scripting:
+<meta charset="UTF-8"> <!-- Character encoding -->
+<link rel="stylesheet" href="style.css"> <!-- CSS link -->
+<script src="script.js"></script> <!-- JavaScript -->
+<style> CSS rules here </style> <!-- Internal CSS -->
+
+10. Special Tags:
+<!DOCTYPE html> <!-- HTML5 declaration -->
+<!-- Comment --> <!-- Comments -->
